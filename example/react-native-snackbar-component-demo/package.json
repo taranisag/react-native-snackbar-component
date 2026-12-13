@@ -22,6 +22,7 @@
   },
   "private": true,
   "overrides": {
+    "cross-spawn@<6.0.7": "6.0.7",
     "hermes-engine": "0.10.0",
     "logkitty": "0.7.1",
     "shell-quote": "1.8.4",
